@@ -19,3 +19,4 @@
 # Bem, aproveitando que o senhor está vendo minha atividade
 # Como o senhor está?
 #  ໒꒰ྀི ╥﹏╥ ꒱ྀིა
+# skskskssksk
