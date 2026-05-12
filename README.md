@@ -12,6 +12,10 @@
 # ⠀⠀⠀⠀⡧⣴⠋⢀⣀⡴⣟⣁⣀⣀⡠⠴⠊⠁⠀
 #
 # ໒꒰ྀི⸝⸝´ ˘ `⸝⸝꒱ྀིა BUNNY
-# ໒꒰ྀི ╥﹏╥ ꒱ྀིა BUNII
-# ૮Ꮚ⑅ ᴗ͈ ˕ ᴗ͈ ꒱ა
-# Acho que já deu pra entender que o meu animal favorito é o coelho, né?
+# ૮Ꮚ⑅ ᴗ͈ ˕ ᴗ͈ ꒱ა BUNI.
+# ໒꒰ྀི ╥﹏╥ ꒱ྀིა
+# Acho que já deu pra perceber que eu gosto de coelhos, né?
+# Skskskssksk
+# Bem, aproveitando que o senhor está vendo minha atividade
+# Como o senhor está?
+#
