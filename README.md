@@ -14,3 +14,4 @@
 # ໒꒰ྀི⸝⸝´ ˘ `⸝⸝꒱ྀིა BUNNY
 # ໒꒰ྀི ╥﹏╥ ꒱ྀིა BUNII
 # ૮Ꮚ⑅ ᴗ͈ ˕ ᴗ͈ ꒱ა
+# Acho que já deu pra entender que o meu animal favorito é o coelho, né?
